@@ -45,7 +45,7 @@ rusty_std = { git = "https://github.com/Rusty-Mill/rusty_mill", rev = "e6bf7786b
 
 # pty / terminal / process control (server + unix client bits)
 [target.'cfg(unix)'.dependencies]
-nix = { version = "0.31", features = ["term", "process", "fs", "signal", "user", "hostname"] }
+nix = { version = "0.32", features = ["term", "process", "fs", "signal", "user", "hostname"] }
 libc = "0.2"
 
 # tty/unix.rs's winsize()/RawMode converge onto rustils' platform::term::Terminal
@@ -58,7 +58,7 @@ platform-linux = { git = "https://github.com/baileyrd/rustils", rev = "525180897
 
 # console control for the Windows client (raw mode, echo-off, size)
 [target.'cfg(windows)'.dependencies]
-windows-sys = { version = "0.61", features = [
+windows-sys = { version = "0.101", features = [
     "Win32_Foundation",
     "Win32_System_Console",
 ] }
